@@ -1,0 +1,7 @@
+Product Name,Division,Sales,Units,Cost,Gross Profit,Orders,Gross Margin %,Profit per Unit,Price per Unit,Cost per Unit,Revenue Contribution %,Profit Contribution %,Margin Volatility (pp),Factory,Segment,Risk Flag,Suggested Action
+Lickable Wallpaper,Other,7860.00,393,3930.00,3930.00,92,50.00,10.00,20.00,10.00,5.54,4.21,0.00,Secret Factory,High-sales / low-margin,Watch,Reprice or renegotiate cost
+Wonka Gum,Other,597.50,478,286.80,310.70,118,52.00,0.65,1.25,0.60,0.42,0.33,0.00,Secret Factory,Low-sales / low-profit,Watch,Reprice or renegotiate cost
+Kazookles,Other,1205.75,371,1113.00,92.75,94,7.69,0.25,3.25,3.00,0.85,0.10,0.00,The Other Factory,Low-sales / low-profit,Critical,Discontinuation review (or reprice)
+SweeTARTS,Sugar,61.50,41,32.80,28.70,10,46.67,0.70,1.50,0.80,0.04,0.03,0.00,Sugar Shack,Low-sales / low-profit,Watch,Reprice or renegotiate cost
+Nerds,Sugar,15.00,10,8.00,7.00,4,46.67,0.70,1.50,0.80,0.01,0.01,0.00,Sugar Shack,Low-sales / low-profit,Watch,Reprice or renegotiate cost
+Fun Dip,Sugar,12.00,8,7.20,4.80,3,40.00,0.60,1.50,0.90,0.01,0.01,,Sugar Shack,Low-sales / low-profit,Watch,Reprice or renegotiate cost
